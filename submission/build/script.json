@@ -1,0 +1,15 @@
+[
+ {"id": "s01-title", "text": "Honest Hours. How long will tonight really take?", "gap": 0.8},
+ {"id": "s02-tasks", "text": "Most students plan homework with guesses. Forty minutes for this problem set. An hour for the lab report.", "gap": 0.5},
+ {"id": "s03-tasks", "text": "And most of us guess short, by a different amount in every subject. Psychologists call it the planning fallacy.", "gap": 0.6},
+ {"id": "s04-record", "text": "Honest Hours learns your pattern. When you finish a task, you log how long it really took. Each dot is one finished task.", "gap": 0.5},
+ {"id": "s05-record", "text": "This student's chemistry runs about one and a half times the guess. Spanish is close to on time.", "gap": 0.6},
+ {"id": "s06-week", "text": "Then it redraws your week. Dashed outlines are your guesses. Solid bars are honest time. The red line is the most you can do in one night.", "gap": 0.5},
+ {"id": "s07-crunch", "text": "Doing each task the night before, Tuesday goes thirty-five minutes over. The guesses alone would never have warned you.", "gap": 0.6},
+ {"id": "s08-spread", "text": "Press Spread it out. Every night stays under the limit, and only the work that has to move, moves.", "gap": 0.5},
+ {"id": "s09-moves", "text": "Here, that is thirty-five minutes of the Gatsby response, started tomorrow, on Monday. Everything else stays on the night before.", "gap": 0.6},
+ {"id": "s10-add", "text": "Add a new task, and it corrects your guess on the spot.", "gap": 0.5},
+ {"id": "s11-timer", "text": "Time it with one button. Press Done when you finish, and the estimate gets sharper every week.", "gap": 0.6},
+ {"id": "s12-private", "text": "There is no account, and nothing leaves your browser.", "gap": 0.6},
+ {"id": "s13-end", "text": "Honest Hours. Made by Aayush Shah, with the assistance of Claude Code. Try it free at the link below.", "gap": 1.2}
+]

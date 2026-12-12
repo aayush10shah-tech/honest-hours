@@ -172,7 +172,7 @@ function Nights({ plan, guess, limit, today, byId, ink }: { plan: Plan; guess?: 
             <div className="when"><b>{d.wd} {d.d}</b>{d.rel && <span>{d.rel}</span>}</div>
             <div className="bars" role="img" aria-label={`${d.wd} ${d.d}: ${n.total ? `${fmt(n.total)} honest${g ? `, ${fmt(g.total)} guessed` : ''}${words ? ` (${words})` : ''}` : 'nothing'}`}>
               <div className="rule" style={{ left: pct(limit) }} />
-              {g && <div className="guess" style={{ width: pct(g.total) }} />}
+              {g && g.total > 0 && <div className="guess" style={{ width: pct(g.total) }} />}
               <div className="honest">
                 {n.slices.map((x) => { const t = byId.get(x.taskId)!; return (
                   <span key={x.taskId} style={{ width: pct(x.min), background: ink(t.subject) }} title={`${t.title}: ${fmt(x.min)}`}><em>{x.min >= 25 ? t.subject : ''}</em></span>
